@@ -1,0 +1,4 @@
+{
+    "command": "npm run test",
+    "working_directory": "/home/kavia/workspace/code-generation/themed-dashboard-application-4097-4106/dashboard_frontend"
+}
